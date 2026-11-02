@@ -3,7 +3,7 @@
 |||
 | -------- | --------------------------------------------------- |
 | Title:   | JC's Romance Enhancement: Biromantic Bastila for K1 |
-| Version: | 1.3.0                                               |
+| Version: | 1.3.1                                               |
 | Game:    | Star Wars: Knights of the Old Republic              |
 | Author:  | JCarter426                                          |
 
@@ -12,14 +12,14 @@ through talking to Bastila as your player gains experience and by choosing certa
 
 Dialogue has been adjusted so that characters will not refer to a female player as a man. Some voiceovers have been spliced to create new lines for female players, while in other cases certain lines or parts of lines were removed.
 
-This mod does not prevent one from pursuing the other romance options normally available to a female player; however, it does affect one dialogue with Bastila and Carth. In the original game, Bastila's path is always picked for male players and Carth's path is always picked for female players. With this mod, the character whose romance has progressed further will e favored instead, based on the player's choices up until that point.
+This mod does not prevent one from pursuing the other romance options normally available to a female player; however, it does affect one dialogue with Bastila and Carth. In the original game, Bastila's path is always picked for male players and Carth's path is always picked for female players. With this mod, the character whose romance has progressed further will be favored instead, based on the player's choices up until that point.
 
 
 # Installation
 
 You must start a new game to experience the full effects of this mod.
 
-1. Extract files from the downloaded archive.
+1. Extract all files from the downloaded archive.
 2. Run INSTALL.exe.
 3. Click "Install Mod" and select your game directory.
 
@@ -30,7 +30,7 @@ This mod only supports the English language version of the game at this time.
 
 During installation, TSLPatcher generates a backup folder and a log recording which files were affected.
 
-1. Restore or delete all all module files affected by this mod. For each module, copy the corresponding .mod file from the backup folder to replace the one in your game's Modules folder if a backup was created, otherwise delete the .mod file from your game's Modules folder.
+1. Restore or delete all module files affected by this mod. For each module, copy the corresponding .mod file from the backup folder to replace the one in your game's Modules folder if a backup was created, otherwise delete the .mod file from your game's Modules folder.
 2. Restore or delete all other files installed by this mod. For each file, check where it was installed, then replace it if a backup was created, otherwise delete it.
 
 

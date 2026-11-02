@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.1] - 2026-11-02
+
+### Fixed
+
+- Correct conflict with Leilukin's Carth Onasi and Male PC Romance. When this mod was installed after Leilukin's mod, a cutscene could break if player failed a Carth romance check according to the logic in Leilukin's mod. This mod will now remove the extra checks added with Leilukin's mod when installed after it.
+
 ## [1.3.0] - 2026-06-12
 
 ### Fixed
